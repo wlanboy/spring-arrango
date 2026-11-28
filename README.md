@@ -1,5 +1,5 @@
-# Spring Boot template
-Spring 4 + webmvc + actuator + arrangodb client
+# spring-arrango: Spring Boot template for ArangoDB
+Spring Boot 4 + webmvc + actuator + ArangoDB client. The template shows how a Spring Boot service stores documents in ArangoDB, runs migrations on startup and imports a Kubernetes cluster as a graph that REST endpoints query.
 
 Minimal Spring Boot service that connects to ArangoDB via Spring Data ArangoDB. It contains an example `Connection` document (collection `connections`) with a repository, an actuator health indicator for the ArangoDB connection, and a lean Tomcat configuration.
 
